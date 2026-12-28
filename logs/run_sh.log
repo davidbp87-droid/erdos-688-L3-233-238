@@ -1,0 +1,24 @@
+OK certs/n233_q5.json: n=233 q=5 cover=NO leaves={'lp': 15095}
+ALL CHECKS PASS
+OK2 certs/n233_q5.json: n=233 q=5 cover=NO leaves={'lp': 15095}
+ALL CHECKS PASS (verify2)
+OK2 witness 233_q3
+OK2 witness 234_q3
+OK2 witness 235_q3
+OK2 witness 236_q3
+OK2 witness 237_q3
+OK2 witness 238_q3
+OK2 witness 239_q3
+OK2 witness 240_q3
+OK2 witness 248_q3
+OK2 witness 249_q3
+OK2 witness 250_q3
+ALL CHECKS PASS (verify2)
+PASS control: flipped cover flag
+PASS control: dropped root child
+PASS control: LP weights shrunk to 1
+PASS control: duplicate LP weight point
+PASS control: perturbed witness residue
+PASS control: witness prime dropped
+ALL NEGATIVE CONTROLS PASS 6
+RUN.SH ALL PASS
